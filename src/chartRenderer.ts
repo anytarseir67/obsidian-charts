@@ -202,6 +202,15 @@ export default class Renderer {
                     },
                     //@ts-ignore
                     spanGaps: yaml.spanGaps,
+                    scales: {
+                        y: {
+                            type: yaml.yType
+                        }
+                        //@ts-ignore
+                        x: {
+                            type: yaml.xType
+                        }
+                    },
                 }
             };
         }
